@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"name": "my-saas",
+			"path": "../../../my-saas"
+		},
+		{
+			"name": "app",
+			"path": "."
+		},
+		{
+			"name": "lib",
+			"path": "../lib"
+		},
+		{
+			"name": "public",
+			"path": "../public"
+		},
+		{
+			"name": "types",
+			"path": "../types"
+		},
+		{
+			"name": "constants",
+			"path": "../constants"
+		}
+	],
+	"settings": {}
+}
